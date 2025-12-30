@@ -1,0 +1,22 @@
+{
+  "name": "varsha-new-year-2026",
+  "version": "1.0.0",
+  "description": "A beautiful New Year 2026 wishing website for Varsha with AI-powered messages",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "new-year",
+    "wishing",
+    "varsha",
+    "2026"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vercel": "^50.1.3"
+  }
+}
+
